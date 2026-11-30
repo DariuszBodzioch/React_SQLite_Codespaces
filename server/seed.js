@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import db from './db.js';
 
 const przykladoweZadania = [
@@ -24,4 +27,14 @@ const resetujIZasil = db.transaction(() => {
 resetujIZasil();
 
 const liczba = db.prepare('SELECT COUNT(*) AS ile FROM zadania').get().ile;
-console.log(`[SQLite Seed] Baza server/baza.db gotowa. Liczba zadań startowych: ${liczba}`);
+const komunikat = `[SQLite Seed] Baza server/baza.db gotowa. Liczba zadań startowych: ${liczba}
+
+Baza jest gotowa. Strona React jeszcze nie działa.
+Otwórz terminal: menu Terminal, potem New Terminal.
+Wpisz polecenie: npm run dev
+Gdy pojawi się powiadomienie o porcie 5173, kliknij Open in Browser.
+`;
+
+const katalogProjektu = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+fs.writeFileSync(path.join(katalogProjektu, 'STAN_BAZY.txt'), komunikat);
+console.log(komunikat.trimEnd());

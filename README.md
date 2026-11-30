@@ -29,13 +29,15 @@ React i serwer **nie startują same**. Samo tworzy się środowisko i plik bazy.
 2. Kliknij zielony przycisk **Code**.
 3. Kliknij zakładkę **Codespaces**. Nie klikaj zakładki Local ani zakładki, która pokazuje adres do skopiowania.
 4. Kliknij **Create codespace on main**.
-5. Poczekaj, aż zniknie napis o tworzeniu środowiska. W terminalu na dole ostatnia ważna linia ma brzmieć:
+5. Gdy edytor się otworzy, pierwszą kartą jest plik `STAN_BAZY.txt`. Na górze tego pliku ma być linia:
 
 ```text
 [SQLite Seed] Baza server/baza.db gotowa. Liczba zadań startowych: 4
 ```
 
-Jeśli terminal jest już pusty, nie wpisuj `npm run setup` drugi raz. Otwórz plik `server/baza.db`. Cztery wiersze w tabeli `zadania` znaczą, że przygotowanie się udało.
+Ta sama linia pojawia się na dole, w terminalu o nazwie **Stan bazy**. Zwykły pusty terminal jej nie pokazuje: przygotowanie bazy kończy się, zanim ten pusty terminal powstanie.
+
+Jeśli pliku `STAN_BAZY.txt` nie ma: menu **Terminal** → **New Terminal**, wpisz `npm run status` i naciśnij **Enter**. Jeśli komunikat mówi, że biblioteki nie są zainstalowane, wpisz `npm run setup` i poczekaj na tę samą linię w tym terminalu.
 
 6. Otwórz nowy terminal: menu **Terminal** → **New Terminal**. Skrót: klawisz **Ctrl** i klawisz z lewym apostrofem (pod klawiszem Escape).
 7. Wpisz dokładnie to polecenie i naciśnij **Enter**:
@@ -58,6 +60,7 @@ http://localhost:5173
 
 9. W prawym dolnym rogu pojawi się powiadomienie o porcie **5173** z opisem **React (Vite)**. Kliknij **Open in Browser**.
 10. Jeśli powiadomienia nie ma: na dole okna, obok napisu Terminal, kliknij **Ports**. W wierszu **5173** kliknij ikonę kuli ziemskiej (**Open in Browser**).
+11. Adres strony zawiera `-5173`. Adres z `-3000` otwiera sam program serwera. Napis **Cannot GET /** na tej stronie znaczy właśnie to: kliknięty został port 3000. W adresie zamień `-3000` na `-5173`.
 
 Dalsza praca jest w pliku `karta_pracy_ucznia.md`. Otwórz go z lewego panelu plików.
 

@@ -8,6 +8,23 @@ const PORT = 3000;
 app.use(cors());
 app.use(express.json());
 
+// Adres główny portu 3000 nie jest stroną React. Uczeń, który kliknie ten port, ma dostać polecenie, nie „Cannot GET /”.
+app.get('/', (req, res) => {
+  res.type('html').send(`<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>To jest serwer, nie strona z listą zadań</title>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; line-height: 1.5">
+  <h1>To jest program serwera (port 3000)</h1>
+  <p>Ten adres nie pokazuje listy zadań. Strona React jest na porcie <strong>5173</strong>.</p>
+  <p>W adresie z Codespaces zamień <strong>-3000</strong> na <strong>-5173</strong>. Albo w panelu <strong>Ports</strong> kliknij ikonę kuli ziemskiej w wierszu 5173.</p>
+  <p>Sam serwer możesz sprawdzić tutaj: <a href="/api/zadania">/api/zadania</a>. To tekst z zadaniami z pliku bazy.</p>
+</body>
+</html>`);
+});
+
 // 1. GET /api/zadania - pobranie wszystkich zadań z bazy SQLite (od najnowszych)
 app.get('/api/zadania', (req, res) => {
   try {

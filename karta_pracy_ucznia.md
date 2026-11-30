@@ -28,10 +28,10 @@ Gdy wierszy jest inna liczba niż 4: w panelu Terminal kliknij **+** (drugi term
 ## 0–10 minut. Uruchomienie
 
 1. Na stronie repozytorium kliknij zielony przycisk **Code**, potem zakładkę **Codespaces**, potem **Create codespace on main**.
-2. Poczekaj na linię `[SQLite Seed] Baza server/baza.db gotowa. Liczba zadań startowych: 4`. React sam się nie uruchamia.
+2. Gdy edytor się otworzy, przeczytaj plik `STAN_BAZY.txt` (otwiera się sam). Pierwsza linia ma brzmieć: `[SQLite Seed] Baza server/baza.db gotowa. Liczba zadań startowych: 4`. Ta linia jest też w terminalu **Stan bazy** na dole okna. Pusty nowy terminal jej nie zawiera. Jeśli pliku nie ma, w terminalu wpisz `npm run status`. React sam się nie uruchamia.
 3. Menu **Terminal** → **New Terminal**. Wpisz `npm run dev` i naciśnij **Enter**. Zostaw ten terminal włączony.
 4. Masz zobaczyć linię `[API] Serwer Express + SQLite działa na http://localhost:3000` oraz adres `http://localhost:5173`.
-5. W powiadomieniu portu **5173** (opis **React (Vite)**) kliknij **Open in Browser**. Gdy powiadomienia nie ma: na dole okna kliknij **Ports**, potem w wierszu 5173 ikonę kuli ziemskiej.
+5. W powiadomieniu portu **5173** (opis **React (Vite)**) kliknij **Open in Browser**. Gdy powiadomienia nie ma: na dole okna kliknij **Ports**, potem w wierszu **5173** ikonę kuli ziemskiej. Adres strony ma w sobie `-5173`. Adres z `-3000` to sam serwer: napis **Cannot GET /** znaczy, że otwarty został port 3000, a nie strona.
 6. Na stronie jest tytuł **Lista zadań — React + SQLite** oraz zdanie: „Dane są zapisywane na stałe w pliku server/baza.db. Strona prosi o nie program serwera.”
 7. Pod formularzem jest tekst: **Brak zadań do wyświetlenia (lub nie wykonano jeszcze Zadania 1).** Na dole: **Liczba zadań: 0** i **Ukończone: 0**. Tak ma być do czasu zadania 1.
 
