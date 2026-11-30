@@ -1,0 +1,22 @@
+### Plik do wtyczki REST Client (jest już w Codespace).
+### Na lekcji kliknij Send Request tylko nad punktem 1.
+### Punkty 2, 3 i 4 zmieniają plik server/baza.db. Zostaw je na później.
+### W pliku client/src/App.jsx wpisuj adres '/api/zadania', bez portu 3000.
+
+### 1. Odczyt wszystkich zadań (metoda GET). Na lekcji wysyłasz tylko to żądanie.
+GET http://localhost:3000/api/zadania
+
+### 2. Dopisanie zadania (metoda POST). Nie wysyłaj tego na lekcji.
+POST http://localhost:3000/api/zadania
+Content-Type: application/json
+
+{
+  "tytul": "Zadanie próbne z pliku test_api.http",
+  "kategoria": "Ogólne"
+}
+
+### 3. Przełączenie statusu zadania o numerze 1 (metoda PATCH). Nie wysyłaj tego na lekcji.
+PATCH http://localhost:3000/api/zadania/1
+
+### 4. Usunięcie zadania o numerze 4 (metoda DELETE). Nie wysyłaj tego na lekcji.
+DELETE http://localhost:3000/api/zadania/4

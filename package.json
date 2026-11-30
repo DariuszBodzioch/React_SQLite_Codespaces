@@ -1,0 +1,13 @@
+{
+  "name": "inf04-react-sqlite-codespaces",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INF.04 PZAI: React + Express + SQLite w GitHub Codespaces (blok 120 min)",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm run seed",
+    "seed": "node server/seed.js",
+    "dev": "node start-dev.mjs",
+    "server": "node server/server.js",
+    "client": "npm run dev --prefix client"
+  }
+}
